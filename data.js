@@ -1,10 +1,11 @@
 window.SITE_DATA = {
-  lastReviewed: '18 November 2026',
+  lastReviewed: '17 December 2026',
   email: 'federico.cacciafesta@unipd.it',
   profile: 'https://www.math.unipd.it/en/department/people/federico.cacciafesta/',
   archive: 'https://www.research.unipd.it/cris/rp/rp84885',
   teaching: 'https://stem.elearning.unipd.it/blocks/course_managers/manager.php?b=175&id=369',
   papers: [
+    {title:'Strichartz estimates for the massless Dirac-Coulomb equation',year:2026,authors:'E. Danesi, Y. Xiong and J. Zhang',venue:'Preprint · arXiv:2612.26605',url:'https://arxiv.org/abs/2612.26605',area:'Dirac & potentials',kind:'preprint',featured:true},
     {title:'Dispersive estimates for Dirac equations in Aharonov-Bohm magnetic fields: massive case',year:2026,authors:"P. D’Ancona, Z. Yin and J. Zhang",venue:'Preprint · arXiv:2611.07445',url:'https://arxiv.org/abs/2611.07445',area:'Dirac & potentials',kind:'preprint',featured:true},
     {title:'Global well-posedness and growth of Sobolev norms for nonlinear Dirac equations with Yukawa potential on compact manifolds',year:2026,authors:'S. Mundula',venue:'Preprint · arXiv:2607.03242',url:'https://arxiv.org/abs/2607.03242',area:'Nonlinear dynamics',kind:'preprint',featured:true},
     {title:'Dispersive estimates for Dirac equations in Aharonov-Bohm magnetic fields: massless case',year:2026,authors:"P. D’Ancona, Z. Yin and J. Zhang",venue:'Journal of Functional Analysis 290, 111267 (2026)',url:'https://arxiv.org/abs/2407.12369',area:'Dirac & potentials',kind:'article',featured:true},
